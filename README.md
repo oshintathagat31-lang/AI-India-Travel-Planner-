@@ -8,7 +8,7 @@ An AI-powered travel planning application built with Python and Streamlit. Desig
 
 ## 🤖 Meet Your AI Travel Planner
 
-
+[▶️ Watch the 30 sec Demo](./demo.mp4)
 
 ---
 
