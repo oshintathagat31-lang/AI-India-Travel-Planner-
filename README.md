@@ -10,6 +10,8 @@ An AI-powered travel planning application built with Python and Streamlit. Desig
 
 [▶️ Watch the 30 sec Demo](./demo.mp4)
 
+Once you open the link, click - View raw to view the video
+
 ---
 
 ## 🎯 Problem Statement
