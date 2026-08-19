@@ -6,17 +6,9 @@ An AI-powered travel planning application built with Python and Streamlit. Desig
 
 ---
 
-## 📸 Screenshots
+## 🤖 Meet Your AI Travel Planner
 
-> *Add screenshots here after running the application.*
->
-> Suggested screenshots:
-> - Home page hero section
-> - Trip planning form
-> - Generated AI itinerary (day-by-day cards)
-> - Budget dashboard with Plotly charts
-> - Interactive OpenStreetMap
-> - Saved trips page
+
 
 ---
 
